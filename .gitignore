@@ -1,0 +1,42 @@
+﻿# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials
+credentials.*
+secrets/
+
+# AWS credentials
+.aws/
+**/.aws/
+
+# Backups and deployment archives
+backup/
+*.zip
+*.tar
+*.tar.gz
+
+# Private operational documentation
+AGAPIAN_DIGITAL_Production_Deployment_and_Developer_Handover.pdf
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and IDE settings
+.vscode/
+.idea/
+
+# Unused original team image alternatives
+assets/images/team/team-background.webp
+assets/images/team/team-background-optimized.webp

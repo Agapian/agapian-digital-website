@@ -1,0 +1,15 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 64">
+  <rect width="72" height="64" rx="8" fill="#101B35"/>
+
+  <!-- White A -->
+  <path d="M5 56 L23 8 H39 L57 56 H44 L40 44 H22 L18 56 Z"
+        fill="#FFFFFF"/>
+
+  <!-- Green triangle inside A -->
+  <path d="M31 25 L23 41 H39 Z"
+        fill="#A6D96A"/>
+
+  <!-- Green dot to the right of A -->
+  <circle cx="65" cy="53" r="4" fill="#A6D96A"/>
+</svg>
