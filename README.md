@@ -52,7 +52,9 @@ agapian-digital-website/
 ├── js/
 ├── index.html
 ├── .gitignore
-└── README.md## Local Development
+└── README.md
+
+## Local Development
 
 Clone the repository:
 
