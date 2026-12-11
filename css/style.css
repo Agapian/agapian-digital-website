@@ -817,7 +817,7 @@ background-repeat: no-repeat;
     font-weight: 800;
 }
 
-.service-icon {
+.service-card-icon {
     position: absolute;
     top: 27px;
     right: 30px;
@@ -2749,13 +2749,6 @@ background-repeat: no-repeat;
     border-color: var(--green);
 }
 
-.service-icon {
-    display: block;
-    color: var(--green);
-    font-size: 27px;
-    margin-bottom: 10px;
-}
-
 .hero-service-card h3 {
     color: #FFFFFF;
     font-size: 13px;
@@ -2861,13 +2854,7 @@ background-repeat: no-repeat;
         padding: 12px 8px;
         border-radius: 9px;
     }
-
-    .service-icon {
-        font-size: 22px;
-        margin-bottom: 7px;
-    }
-
-    .hero-service-card h3 {
+.hero-service-card h3 {
         font-size: 11px;
     }
 
@@ -3218,33 +3205,13 @@ background-repeat: no-repeat;
 
 
 
-/* AGAPIAN - Service Icon Containers */
-
-.service-icon {
-    position: absolute;
-    top: 27px;
-    right: 30px;
-
-    width: 52px;
-    height: 52px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    background: #EAF2DF;
-    color: #78B83F;
-
-    border-radius: 11px;
-}
-
-/* SVG icon alignment */
-
-.service-icon svg {
+/* Service-card SVG icons: scoped so they cannot affect other components */
+.service-card-icon svg {
     display: block;
-    width: 25px;
-    height: 25px;
-
+    width: 24px !important;
+    height: 24px !important;
+    max-width: 24px;
+    max-height: 24px;
     fill: none !important;
     stroke: currentColor !important;
     stroke-width: 1.8;
@@ -3286,8 +3253,15 @@ background-repeat: no-repeat;
 }
 
 .footer-socials a svg {
-    width: 19px;
-    height: 19px;
+    display: block;
+    flex: 0 0 19px;
+    width: 19px !important;
+    height: 19px !important;
+    min-width: 19px;
+    min-height: 19px;
+    max-width: 19px;
+    max-height: 19px;
+    color: inherit;
     fill: none;
     stroke: currentColor;
     stroke-width: 1.7;
@@ -3297,8 +3271,8 @@ background-repeat: no-repeat;
 
 .footer-socials a:first-child svg,
 .footer-socials a:nth-child(2) svg {
-    fill: currentColor;
-    stroke: none;
+    fill: currentColor !important;
+    stroke: none !important;
 }
 
 .footer-socials a:hover {
