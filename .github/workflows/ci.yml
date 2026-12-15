@@ -1,0 +1,31 @@
+﻿name: AGAPIAN DIGITAL - CI Pipeline
+
+on:
+  push:
+    branches:
+      - "**"
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  validate-website:
+    name: Validate Website
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout source code
+        uses: actions/checkout@v4
+
+      - name: Verify required website files
+        run: |
+          test -f index.html
+          test -f css/style.min.css
+          test -f js/script.js
+          echo "All required website files are present."
+
+      - name: Check Git whitespace errors
+        run: git diff HEAD^ HEAD --check || git diff --check
+
+      - name: CI completed
+        run: echo "AGAPIAN DIGITAL CI pipeline passed."
